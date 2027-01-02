@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pony-scan"
+version = "1.0.0"
+description = "Zero-dependency prompt-injection scanner for documents, HTML, directories, and URLs."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Sujith M", email = "contact@sujith.tech" }]
+keywords = ["ai-security", "prompt-injection", "llm-security", "rag", "mcp", "scanner", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/sujith-himself/pony"
+Repository = "https://github.com/sujith-himself/pony"
+Issues = "https://github.com/sujith-himself/pony/issues"
+
+[project.scripts]
+pony = "pony.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pony*"]
